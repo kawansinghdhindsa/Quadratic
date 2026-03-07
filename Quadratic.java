@@ -19,7 +19,6 @@ public class Quadratic {
         System.out.printf("X=%.2f%n",Y);
         System.out.printf("%.2f/%.2f = %.2f%n",G,H,G/H);
         System.out.printf("%.2f/%.2f = %.2f%n",I,H,I/H);
-        //String j = "+";
         if (S>=0 && T>=0){
             System.out.printf("(X+%.2f)(x+%.2f)",S,T);
         }else if (S<0 && T>=0){
@@ -28,6 +27,17 @@ public class Quadratic {
             System.out.printf("(X+%.2f)(x%.2f)",S,T);
         }else if (S<0 && T<0){
             System.out.printf("(X%.2f)(x%.2f)",S,T);
+        }
+        System.out.printf("%nExpand?(Y/N)");
+        String Expand = input.next();
+        if (Expand.equals("Y")){
+            double E = Math.pow(B, 2)-4*A*C;
+            System.out.printf("%.2f +/- SQRT(%.2f)",B*-1,E);
+            System.out.printf("%n");
+            for (int Line=0;Line<30;Line++){
+                System.out.printf("-");
+            }
+            System.out.printf(("%n(2*%.2f) = %.2f"),A,2*A);
         }
     }
 }
